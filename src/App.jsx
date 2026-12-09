@@ -33,12 +33,15 @@ import Donate from "./screen/Donate";
 import Partnership from "./screen/Partnership";
 import ContactUs from "./screen/ContactUs";
 import GalleryPage from "./screen/GalleryPage";
+import PostLink from "./screen/PostLink";
 import ComingSoonPage from "./screen/ComingSoonPage";
 import Footer from "./components/Home/Footer";
 import Ransomware from "./screen/Ransomware";
 import PhishingAttack from "./screen/PhishingAttack";
 import CHFI from "./screen/CHFI";
 import PrivacyPolicy from "./screen/PrivacyPolicy";
+import PaymentPolicy from "./screen/PaymentPolicy";
+import RefundPolicy from "./screen/RefundPolicy";
 import Login from "./screen/Login";
 import GoogleCallback from "./screen/GoogleCallback";
 import AppleCallback from "./screen/AppleCallback";
@@ -90,7 +93,7 @@ const AppContent = () => {
   }, [location.pathname, location.hash]);
 
   // Hide footer on live-class route
-  const hideFooter = location.pathname.startsWith("/live-class/");
+  const hideFooter = location.pathname.startsWith("/live-class/") || location.pathname.startsWith("/p/");
 
   return (
     <>
@@ -118,6 +121,7 @@ const AppContent = () => {
           element={<CPENT />}
         />
         <Route path="/gallery" element={<GalleryPage />} />
+        <Route path="/p/:id" element={<PostLink />} />
         <Route path="/certified-network-defender" element={<CND />} />
         <Route path="/certified-cloud-security-engineer" element={<CCSE />} />
         <Route path="/certified-devsecops-engineer" element={<ECDE />} />
@@ -134,6 +138,8 @@ const AppContent = () => {
         <Route path="/auth/callback" element={<GoogleCallback />} />
         <Route path="/course" element={<Course />} />
         <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+        <Route path="/payment-policy" element={<PaymentPolicy />} />
+        <Route path="/refund-and-cancellation-policy" element={<RefundPolicy />} />
         <Route path="/delete-account" element={<DeleteAccount />} />
         <Route path="/classes/:id" element={<Classes />} />
         <Route element={<RequireAuth />}>

@@ -145,6 +145,18 @@
     <priority>0.4</priority>
   </url>
   <url>
+    <loc>https://www.cyberawareness.ngo/payment-policy</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
+    <loc>https://www.cyberawareness.ngo/refund-and-cancellation-policy</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.4</priority>
+  </url>
+  <url>
     <loc>https://www.cyberawareness.ngo/legal-identity</loc>
     <lastmod>2026-09-15</lastmod>
     <changefreq>monthly</changefreq>
